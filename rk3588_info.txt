@@ -1,0 +1,353 @@
+========== 1. 系统信息 ==========
+Linux noble 5.10.226 #74 SMP Fri Aug 14 16:07:28 CST 2026 aarch64 aarch64 aarch64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+系统架构：
+aarch64
+arm64
+
+========== 2. CPU 信息 ==========
+架构：                                aarch64
+CPU 运行模式：                        32-bit, 64-bit
+字节序：                              Little Endian
+CPU:                                  8
+在线 CPU 列表：                       0-7
+厂商 ID：                             ARM
+型号名称：                            Cortex-A55
+型号：                                0
+每个核的线程数：                      1
+每个座的核数：                        4
+座：                                  1
+步进：                                r2p0
+CPU(s) scaling MHz:                   100%
+CPU 最大 MHz：                        1800.0000
+CPU 最小 MHz：                        408.0000
+BogoMIPS：                            48.00
+标记：                                fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+型号名称：                            Cortex-A76
+型号：                                0
+每个核的线程数：                      1
+每个座的核数：                        2
+座：                                  2
+步进：                                r4p0
+CPU(s) scaling MHz:                   100%
+CPU 最大 MHz：                        2352.0000
+CPU 最小 MHz：                        408.0000
+BogoMIPS：                            48.00
+标记：                                fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+L1d 缓存：                            384 KiB (8 instances)
+L1i 缓存：                            384 KiB (8 instances)
+L2 缓存：                             2.5 MiB (8 instances)
+L3 缓存：                             3 MiB (1 instance)
+Vulnerability Gather data sampling:   Not affected
+Vulnerability Itlb multihit:          Not affected
+Vulnerability L1tf:                   Not affected
+Vulnerability Mds:                    Not affected
+Vulnerability Meltdown:               Not affected
+Vulnerability Mmio stale data:        Not affected
+Vulnerability Reg file data sampling: Not affected
+Vulnerability Retbleed:               Not affected
+Vulnerability Spec rstack overflow:   Not affected
+Vulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:             Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:             Vulnerable: Unprivileged eBPF enabled
+Vulnerability Srbds:                  Not affected
+Vulnerability Tsx async abort:        Not affected
+
+processor	: 0
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x2
+CPU part	: 0xd05
+CPU revision	: 0
+
+processor	: 1
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x2
+CPU part	: 0xd05
+CPU revision	: 0
+
+processor	: 2
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x2
+CPU part	: 0xd05
+CPU revision	: 0
+
+processor	: 3
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x2
+CPU part	: 0xd05
+CPU revision	: 0
+
+processor	: 4
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x4
+CPU part	: 0xd0b
+CPU revision	: 0
+
+processor	: 5
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x4
+CPU part	: 0xd0b
+CPU revision	: 0
+
+processor	: 6
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x4
+CPU part	: 0xd0b
+CPU revision	: 0
+
+processor	: 7
+BogoMIPS	: 48.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x4
+CPU part	: 0xd0b
+CPU revision	: 0
+
+Serial		: 6191438c2aaad2ad
+
+========== 3. RK3588 芯片信息 ==========
+设备型号：
+CreateBest CB082 V1.1
+设备型号：
+CreateBest CB082 V1.1
+
+========== 4. GPU 信息 ==========
+总计 0
+drwxr-xr-x  2 root root        120 11月 20 14:44 by-path
+crw-rw----+ 1 root video  226,   0 11月 20 15:03 card0
+crw-rw----+ 1 root video  226,   1 11月 20 14:44 card1
+crw-rw----+ 1 root render 226, 128 11月 20 14:44 renderD128
+crw-rw----+ 1 root render 226, 129 11月 20 14:44 renderD129
+crw-rw---- 1 root video 10, 120 11月 20 14:44 /dev/mali0
+
+GPU 驱动信息：
+DRIVER=mali
+OF_NAME=gpu
+OF_FULLNAME=/gpu@fb000000
+OF_COMPATIBLE_0=arm,mali-bifrost
+OF_COMPATIBLE_N=1
+MODALIAS=of:NgpuT(null)Carm,mali-bifrost
+DRIVER=mali
+OF_NAME=gpu
+OF_FULLNAME=/gpu@fb000000
+OF_COMPATIBLE_0=arm,mali-bifrost
+OF_COMPATIBLE_N=1
+MODALIAS=of:NgpuT(null)Carm,mali-bifrost
+
+========== 5. NPU 信息 ==========
+总计 0
+lrwxrwxrwx 1 root root 0 11月 23 13:22 dmc -> ../../devices/platform/dmc/devfreq/dmc
+lrwxrwxrwx 1 root root 0 11月 23 13:22 fb000000.gpu -> ../../devices/platform/fb000000.gpu/devfreq/fb000000.gpu
+lrwxrwxrwx 1 root root 0 11月 23 13:22 fdab0000.npu -> ../../devices/platform/fdab0000.npu/devfreq/fdab0000.npu
+[    2.966922] mali fb000000.gpu: Execution proceeding normally with fallback match
+[    2.966930] mali fb000000.gpu: GPU identified as 0x7 arch 10.8.6 r0p0 status 0
+[    2.967000] mali fb000000.gpu: CSF_GPU_RESET_TIMEOUT is capped from 20666ms to 4500ms
+[    2.967008] mali fb000000.gpu: KBASE_PRFCNT_ACTIVE_TIMEOUT is capped from 40000ms to 4500ms
+[    2.967014] mali fb000000.gpu: KBASE_AS_INACTIVE_TIMEOUT is capped from 40000ms to 4500ms
+[    2.967020] mali fb000000.gpu: CSF_FIRMWARE_STOP_TIMEOUT is capped from 40000ms to 4500ms
+[    2.967056] mali fb000000.gpu: No priority control manager is configured
+[    2.967063] mali fb000000.gpu: Large page allocation set to false after hardware feature check
+[    2.967310] mali fb000000.gpu: No memory group manager is configured
+[    2.967347] mali fb000000.gpu: Protected memory allocator not available
+[    2.968304] mali fb000000.gpu: l=15000 h=85000 hyst=5000 l_limit=0 h_limit=800000000 h_table=0
+[    2.968881] mali fb000000.gpu: Probed as mali0
+[    3.087532] input: adc-keys as /devices/platform/adc-keys/input/input8
+[    3.120495] input: gpio-keys as /devices/platform/gpio-keys/input/input9
+[    3.121996] RKNPU fdab0000.npu: Adding to iommu group 0
+[    3.122123] RKNPU fdab0000.npu: RKNPU: rknpu iommu is enabled, using iommu mode
+[    3.122242] RKNPU fdab0000.npu: can't request region for resource [mem 0xfdab0000-0xfdabffff]
+[    3.122254] RKNPU fdab0000.npu: can't request region for resource [mem 0xfdac0000-0xfdacffff]
+[    3.122260] RKNPU fdab0000.npu: can't request region for resource [mem 0xfdad0000-0xfdadffff]
+[    3.122359] [drm] Initialized rknpu 0.9.8 20240828 for fdab0000.npu on minor 1
+[    3.122885] RKNPU fdab0000.npu: RKNPU: bin=0
+[    3.123054] RKNPU fdab0000.npu: leakage=12
+[    3.123069] debugfs: Directory 'fdab0000.npu-rknpu' with parent 'vdd_npu_s0' already present!
+[    3.124649] RKNPU fdab0000.npu: pvtm=913
+[    3.125028] RKNPU fdab0000.npu: pvtm-volt-sel=5
+[    3.126017] RKNPU fdab0000.npu: avs=0
+[    3.126098] RKNPU fdab0000.npu: rockchip_pvtpll_set_volt_sel: error cfg clk_id=6 voltsel (-1)
+[    3.126220] RKNPU fdab0000.npu: l=15000 h=85000 hyst=5000 l_limit=0 h_limit=800000000 h_table=0
+[    3.126721] RKNPU fdab0000.npu: failed to find power_model node
+[    3.126733] RKNPU fdab0000.npu: RKNPU: failed to initialize power model
+[    3.126740] RKNPU fdab0000.npu: RKNPU: failed to get dynamic-coefficient
+[    3.134028] I : [File] : drivers/gpu/arm/mali400/mali/linux/mali_kernel_linux.c; [Line] : 406; [Func] : mali_module_init(); svn_rev_string_from_arm of this mali_ko is '', rk_ko_ver is '5', built at '14:38:45', on 'Jul 30 2026'.
+[    3.134365] Mali: 
+[    3.134367] Mali device driver loaded
+[    3.544009] input: SIGMACHIP USB Keyboard as /devices/platform/usbdrd3_1/fc400000.usb/xhci-hcd.8.auto/usb7/7-1/7-1:1.0/0003:1C4F:0002.0001/input/input10
+[    3.599842] hid-generic 0003:1C4F:0002.0001: input,hidraw0: USB HID v1.10 Keyboard [SIGMACHIP USB Keyboard] on usb-xhci-hcd.8.auto-1/input0
+[    3.603363] input: SIGMACHIP USB Keyboard Consumer Control as /devices/platform/usbdrd3_1/fc400000.usb/xhci-hcd.8.auto/usb7/7-1/7-1:1.1/0003:1C4F:0002.0002/input/input11
+[    3.662794] input: SIGMACHIP USB Keyboard System Control as /devices/platform/usbdrd3_1/fc400000.usb/xhci-hcd.8.auto/usb7/7-1/7-1:1.1/0003:1C4F:0002.0002/input/input12
+[    3.663024] hid-generic 0003:1C4F:0002.0002: input,hidraw1: USB HID v1.10 Device [SIGMACHIP USB Keyboard] on usb-xhci-hcd.8.auto-1/input1
+[    3.762238] input: SIGMACHIP Usb Mouse as /devices/platform/fc8c0000.usb/usb4/4-1/4-1:1.0/0003:1C4F:0034.0003/input/input13
+[    3.819525] hid-generic 0003:1C4F:0034.0003: input,hidraw2: USB HID v1.10 Mouse [SIGMACHIP Usb Mouse] on usb-fc8c0000.usb-1/input0
+[    4.379303] [BT_RFKILL]: rfkill_rk_set_power: set bt wake_host input!
+[    7.246981] mali fb000000.gpu: use 'driver built-in firmware' directly
+[    7.246991] mali fb000000.gpu: Loading Mali firmware 0x1010000
+[    7.248581] mali fb000000.gpu: Mali firmware git_sha: 8e5cfcfec20cc8aff8509d37e72babc935d34a3b 
+[    7.250863] mali fb000000.gpu: CSF_SCHED_PROTM_PROGRESS_TIMEOUT is capped from 8738ms to 4500ms
+[    7.259094] mali fb000000.gpu: Clearing BASE_MEM_UNCACHED_GPU flag to avoid MMA violation
+[  253.374904] mali fb000000.gpu: Tiler heap reclaim scan freed pages: 1024 (unused: 1024)
+[  991.706624] mali fb000000.gpu: Tiler heap reclaim scan freed pages: 3072 (unused: 3072)
+[ 1055.806291] mali fb000000.gpu: Tiler heap reclaim scan freed pages: 1536 (unused: 1536)
+
+========== 6. 内存信息 ==========
+               total        used        free      shared  buff/cache   available
+内存：          15Gi       1.8Gi       1.8Gi        34Mi        12Gi        13Gi
+交换：         2.0Gi       5.2Mi       2.0Gi
+MemTotal:       16327528 kB
+MemFree:         1876372 kB
+MemAvailable:   14451860 kB
+Buffers:          250932 kB
+Cached:         12227220 kB
+SwapCached:            0 kB
+Active:          2772396 kB
+Inactive:       10782496 kB
+Active(anon):       4092 kB
+Inactive(anon):  1115968 kB
+Active(file):    2768304 kB
+Inactive(file):  9666528 kB
+Unevictable:       26760 kB
+Mlocked:           18628 kB
+SwapTotal:       2097148 kB
+SwapFree:        2091772 kB
+Dirty:               176 kB
+Writeback:             0 kB
+AnonPages:       1103372 kB
+Mapped:           486872 kB
+
+========== 7. 存储信息 ==========
+NAME         MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+mmcblk0      179:0    0 232.9G  0 disk 
+├─mmcblk0p1  179:1    0     4M  0 part 
+├─mmcblk0p2  179:2    0     4M  0 part 
+├─mmcblk0p3  179:3    0    96M  0 part 
+├─mmcblk0p4  179:4    0   512K  0 part 
+├─mmcblk0p5  179:5    0   128M  0 part 
+└─mmcblk0p6  179:6    0 232.7G  0 part /
+mmcblk0boot0 179:32   0     4M  1 disk 
+mmcblk0boot1 179:64   0     4M  1 disk 
+zram0        254:0    0     2G  0 disk [SWAP]
+文件系统        大小  已用  可用 已用% 挂载点
+/dev/root       229G   27G  193G   13% /
+tmpfs           7.8G   13M  7.8G    1% /dev/shm
+tmpfs           3.2G  2.4M  3.2G    1% /run
+tmpfs           5.0M   24K  5.0M    1% /run/lock
+tmpfs           7.8G  2.0M  7.8G    1% /tmp
+tmpfs           1.6G  148K  1.6G    1% /run/user/1000
+文件系统         Inodes  已用I    可用I 已用I% 挂载点
+/dev/root      15164128 239608 14924520     2% /
+tmpfs           2040941     54  2040887     1% /dev/shm
+tmpfs            819200   1390   817810     1% /run
+tmpfs           2040941      9  2040932     1% /run/lock
+tmpfs           2040941     54  2040887     1% /tmp
+tmpfs            408188    144   408044     1% /run/user/1000
+
+========== 8. PCIe 设备 ==========
+
+========== 9. 视频编解码器 ==========
+
+========== 10. Docker 信息 ==========
+Client: Docker Engine - Community
+ Version:           29.10.0
+ API version:       1.57
+ Go version:        go1.27.4
+ Git commit:        fdd4b8e
+ Built:             Mon Nov 16 11:00:43 2026
+ OS/Arch:           linux/arm64
+ Context:           default
+
+Server: Docker Engine - Community
+ Engine:
+  Version:          29.10.0
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4
+  Git commit:       06db173
+  Built:            Mon Nov 16 11:01:05 2026
+  OS/Arch:          linux/arm64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+ Runtimes: io.containerd.runc.v2 runc
+ Default Runtime: runc
+ OSType: linux
+ Architecture: aarch64
+IMAGE                    ID             DISK USAGE   CONTENT SIZE   EXTRA
+auto_video_mark:latest   62f4d8d3eaee       14.2GB         7.05GB   U    
+hello-world:latest       1e4c05b897a7       22.6kB         10.3kB   U    
+
+========== 11. NVIDIA 信息（如果存在） ==========
+./rk3588_info.sh: 79: nvidia-smi: not found
+./rk3588_info.sh: 80: nvidia-ctk: not found
+
+========== 12. Python 信息 ==========
+Python 3.12.3
+/usr/bin/python3: No module named pip
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'torch'
+
+========== 13. 内核和驱动 ==========
+5.10.226
+Module                  Size  Used by
+bridge                225280  0
+stp                    20480  1 bridge
+llc                    20480  2 bridge,stp
+aic8800u_fdrv         630784  0
+aic_load_fw            81920  1 aic8800u_fdrv
+pcie_rkep              40960  0
+nfnetlink              16384  2
+
+========== 14. USB 及外接设备 ==========
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 1a40:0201 Terminus Technology Inc. FE 2.1 7-port Hub
+Bus 001 Device 004: ID a69c:8801 aicsemi AIC Wlan
+Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 003 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
+Bus 004 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
+Bus 005 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 006 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 007 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 008 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+
+========== 信息采集完成 ==========

@@ -1,0 +1,13 @@
+硬件项目	你的机器实际情况
+SoC	Rockchip RK3588
+CPU	4× Cortex-A76 + 4× Cortex-A55
+CPU 架构	ARM64 / aarch64
+操作系统	Ubuntu 24.04.4 LTS
+内核	Linux 5.10.226
+内存	16GB
+Swap	2GB zram
+存储	232.9GB eMMC
+GPU	ARM Mali，设备节点 /dev/mali0
+NPU	RK3588 RKNPU，驱动版本 0.9.8
+Docker	已安装，ARM64
+Python	3.12.3
